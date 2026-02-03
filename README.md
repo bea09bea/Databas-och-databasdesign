@@ -1,2 +1,12 @@
 # Databas-och-databasdesign
-Bibliotek-program som slutprojekt för databas och databasdesign kurs för JAVA25
+Ett bibliotek som slutprojekt för kursen databas och databasdesign (Javautvecklare 2025)
+
+Funktionaliteter i programmet:
+- logga in & logga ut (hash + salt lösenord)
+- låna
+- lämna tillbaka
+- söka i bibliotek
+- se historik
+- se sin inventory
+- reservera
+- uppdatera konto
